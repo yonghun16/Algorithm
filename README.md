@@ -6,7 +6,7 @@
 
 | 백준 (Solved.ac) | 정올 (JUNGOL) | 프로그래머스 (Programmers) |
 | :---: | :---: | :---: |
-| <a href="https://solved.ac/profile/yonghun16"><img src="http://mazassumnida.wtf/api/v2/generate_badge?boj=yonghun16" width="330"/></a> | <a href="https://jungol.co.kr/account/71256"><img src="jungol_badge.svg" width="330"/></a> | <img src="programmers_badge.svg" width="330"/> |
+| <a href="https://solved.ac/profile/yonghun16"><img src="http://mazassumnida.wtf/api/v2/generate_badge?boj=yonghun16" width="330"/></a> | <a href="https://jungol.co.kr/account/71256"><img src="jungol_badge.svg" width="330"/></a> | <a href="https://school.programmers.co.kr/learn/challenges"><img src="programmers_badge.svg" width="330"/> |
 
 ## 백준
 

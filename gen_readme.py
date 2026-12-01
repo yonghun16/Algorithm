@@ -66,6 +66,7 @@ PROGRAMMERS_NAME = "yonghun16"
 PROGRAMMERS_BADGE_PATH = "programmers_badge.svg"
 PROGRAMMERS_SIGN_IN_URL = "https://programmers.co.kr/api/v1/account/sign-in"
 PROGRAMMERS_RECORD_URL = "https://programmers.co.kr/api/v1/users/record"
+PROGRAMMERS_URL = "https://school.programmers.co.kr/learn/challenges"
 
 # 난이도(티어)별 색. 난이도 폴더명의 첫 단어(예: "Silver 5" → "Silver")로 찾는다.
 TIER_COLORS = {
@@ -446,7 +447,7 @@ BADGE_TABLE = (
     "| :---: | :---: | :---: |\n"
     f'| <a href="{SOLVED_AC_PROFILE_URL}"><img src="{SOLVED_AC_BADGE_URL}" width="330"/></a> '
     f'| <a href="{JUNGOL_PROFILE_URL}"><img src="{JUNGOL_BADGE_PATH}" width="330"/></a> '
-    f'| <img src="{PROGRAMMERS_BADGE_PATH}" width="330"/> |\n\n'
+    f'| <a href="{PROGRAMMERS_URL}"><img src="{PROGRAMMERS_BADGE_PATH}" width="330"/> |\n\n'
 )
 
 
