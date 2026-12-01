@@ -12,6 +12,7 @@
 
 | 온라인 저지 | 번호 | 문제 | 난이도 | 태그 | 풀이 |
 |------|------|------|--------|------|------|
+| 백준 | 1009 | 분산처리 | Bronze |  | [코드](https://github.com/yonghun16/Algorithm/tree/main/%EB%B0%B1%EC%A4%80/Bronze/1009_%EB%B6%84%EC%82%B0%EC%B2%98%EB%A6%AC) |
 | 백준 | 2493 | [탑](https://www.acmicpc.net/problem/2493) | Gold | JS, | [코드](https://github.com/yonghun16/Algorithm/tree/main/%EB%B0%B1%EC%A4%80/Gold/2493_%ED%83%91) |
 | 백준 | 17609 | [회문](https://www.acmicpc.net/problem/17609) | Gold | JS, greedy, string | [코드](https://github.com/yonghun16/Algorithm/tree/main/%EB%B0%B1%EC%A4%80/Gold/17609_%ED%9A%8C%EB%AC%B8) |
 | 백준 | 14725 | [개미굴](https://www.acmicpc.net/problem/14725) | Gold | JS, 자료구조, 집합, 트라이 | [코드](https://github.com/yonghun16/Algorithm/tree/main/%EB%B0%B1%EC%A4%80/Gold/14725_%EA%B0%9C%EB%AF%B8%EA%B5%B4) |
@@ -61,12 +62,13 @@
 | 백준 | 10814 | [나이순 정렬](https://www.acmicpc.net/problem/10814) | Silver | JS, 정렬, 집합, 맵 | [코드](https://github.com/yonghun16/Algorithm/tree/main/%EB%B0%B1%EC%A4%80/Silver/10814_%EB%82%98%EC%9D%B4%EC%88%9C_%EC%A0%95%EB%A0%AC) |
 | 백준 | 1205 | [등수구하기](https://www.acmicpc.net/problem/1205) | Silver | C, 구현 | [코드](https://github.com/yonghun16/Algorithm/tree/main/%EB%B0%B1%EC%A4%80/Silver/1205_%EB%93%B1%EC%88%98%EA%B5%AC%ED%95%98%EA%B8%B0) |
 | 백준 | 28074 | [모비스](https://www.acmicpc.net/problem/) | Bronze | Python, String | [코드](https://github.com/yonghun16/Algorithm/tree/main/%EB%B0%B1%EC%A4%80/Bronze/28074_%E1%84%86%E1%85%A9%E1%84%87%E1%85%B5%E1%84%89%E1%85%B3) |
-| 백준 | 1094 | [막대기](https://www.acmicpc.net/problem/1094) | Silver | C, 수학 | [코드](https://github.com/yonghun16/Algorithm/tree/main/%EB%B0%B1%EC%A4%80/Silver/1094_%EB%A7%89%EB%8C%80%EA%B8%B0) |
 
 ## 정올
 
 | 온라인 저지 | 번호 | 문제 | 난이도 | 태그 | 풀이 |
 |------|------|------|--------|------|------|
+| 정올 | 7021 | 등교 | Bronze |  | [코드](https://github.com/yonghun16/Algorithm/tree/main/%EC%A0%95%EC%98%AC/Bronze/7021_%EB%93%B1%EA%B5%90) |
+| 정올 | 2793 | 전자레인지 | Bronze |  | [코드](https://github.com/yonghun16/Algorithm/tree/main/%EC%A0%95%EC%98%AC/Bronze/2793_%EC%A0%84%EC%9E%90%EB%A0%88%EC%9D%B8%EC%A7%80) |
 | 정올 | 1901 | [소수 구하기](https://www.acmicpc.net/problem/1901) | Bronze | Python, Math | [코드](https://github.com/yonghun16/Algorithm/tree/main/%EC%A0%95%EC%98%AC/Bronze/1901_%EC%86%8C%EC%88%98_%EA%B5%AC%ED%95%98%EA%B8%B0) |
 | 정올 | 2811 | [소수와 합성수](https://jungol.co.kr/problem/2811) | Bronze | Python, | [코드](https://github.com/yonghun16/Algorithm/tree/main/%EC%A0%95%EC%98%AC/Bronze/2811_%EC%86%8C%EC%88%98%EC%99%80_%ED%95%A9%EC%84%B1%EC%88%98) |
 | 정올 | 1009 | [각자리수의 역과 합](https://jungol.co.kr/problem/1009) | Bronze | Python, Math | [코드](https://github.com/yonghun16/Algorithm/tree/main/%EC%A0%95%EC%98%AC/Bronze/1009_%EA%B0%81%EC%9E%90%EB%A6%AC%EC%88%98%EC%9D%98_%EC%97%AD%EA%B3%BC_%ED%95%A9) |
