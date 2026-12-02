@@ -12,6 +12,7 @@
 
 | 온라인 저지 | 번호 | 문제 | 난이도 | 태그 | 풀이 |
 |------|------|------|--------|------|------|
+| 백준 | 1662 | [압축](https://www.acmicpc.net/problem/1662) | Gold | Python, Stack, String | [코드](https://github.com/yonghun16/Algorithm/tree/main/%EB%B0%B1%EC%A4%80/Gold/1662_%EC%95%95%EC%B6%95) |
 | 백준 | 1009 | 분산처리 | Bronze |  | [코드](https://github.com/yonghun16/Algorithm/tree/main/%EB%B0%B1%EC%A4%80/Bronze/1009_%EB%B6%84%EC%82%B0%EC%B2%98%EB%A6%AC) |
 | 백준 | 2493 | [탑](https://www.acmicpc.net/problem/2493) | Gold | JS, | [코드](https://github.com/yonghun16/Algorithm/tree/main/%EB%B0%B1%EC%A4%80/Gold/2493_%ED%83%91) |
 | 백준 | 17609 | [회문](https://www.acmicpc.net/problem/17609) | Gold | JS, greedy, string | [코드](https://github.com/yonghun16/Algorithm/tree/main/%EB%B0%B1%EC%A4%80/Gold/17609_%ED%9A%8C%EB%AC%B8) |
@@ -61,7 +62,6 @@
 | 백준 | 30019 | [강의실 예약 시스템](https://www.acmicpc.net/problem/30019) | Bronze | Python, 구현, 그리디 | [코드](https://github.com/yonghun16/Algorithm/tree/main/%EB%B0%B1%EC%A4%80/Bronze/30019_%EA%B0%95%EC%9D%98%EC%8B%A4_%EC%98%88%EC%95%BD_%EC%8B%9C%EC%8A%A4%ED%85%9C) |
 | 백준 | 10814 | [나이순 정렬](https://www.acmicpc.net/problem/10814) | Silver | JS, 정렬, 집합, 맵 | [코드](https://github.com/yonghun16/Algorithm/tree/main/%EB%B0%B1%EC%A4%80/Silver/10814_%EB%82%98%EC%9D%B4%EC%88%9C_%EC%A0%95%EB%A0%AC) |
 | 백준 | 1205 | [등수구하기](https://www.acmicpc.net/problem/1205) | Silver | C, 구현 | [코드](https://github.com/yonghun16/Algorithm/tree/main/%EB%B0%B1%EC%A4%80/Silver/1205_%EB%93%B1%EC%88%98%EA%B5%AC%ED%95%98%EA%B8%B0) |
-| 백준 | 28074 | [모비스](https://www.acmicpc.net/problem/) | Bronze | Python, String | [코드](https://github.com/yonghun16/Algorithm/tree/main/%EB%B0%B1%EC%A4%80/Bronze/28074_%E1%84%86%E1%85%A9%E1%84%87%E1%85%B5%E1%84%89%E1%85%B3) |
 
 ## 정올
 
