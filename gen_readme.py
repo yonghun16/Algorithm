@@ -40,7 +40,7 @@ PROGRAMMERS = "프로그래머스"
 OJ_LIST = [BAEKJOON, JUNGOL, PROGRAMMERS]
 
 MAX_COUNT = 50  # 온라인 저지별로 README에 보여줄 최근 문제 수
-SOURCE_EXTS = (".c", ".cpp", ".java", ".py", ".js", ".ts", ".rs")
+SOURCE_EXTS = (".c", ".cpp", ".java", ".rs", ".ts", ".js", ".py")
 README_PATH = "README.md"
 GITHUB_REPO_URL = "https://github.com/yonghun16/Algorithm"
 
