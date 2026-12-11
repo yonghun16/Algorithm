@@ -2,8 +2,8 @@
  * Sub    : [BOJ] 14503 로봇 청소기
  * Date   : 2026-12-11
  * Link   : https://www.acmicpc.net/problem/14503
- * Level  : 골드 5
- * Tag    : TypeScript, 구현, 시뮬레이션
+ * Level  : Gold 5
+ * Tag    : TS, 구현, 시뮬레이션
  * ------------------------------------------------------------
  * Approach
  * 로봇의 상태(위치, 방향)를 그대로 시뮬레이션한다.

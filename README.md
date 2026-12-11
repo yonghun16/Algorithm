@@ -12,7 +12,7 @@
 
 | 온라인 저지 | 번호 | 문제 | 난이도 | 태그 | 풀이 |
 |------|------|------|--------|------|------|
-| 백준 | 14503 | [로봇 청소기](https://www.acmicpc.net/problem/14503) | Gold | TS, 구현, 시뮬레이션 | [코드](https://github.com/yonghun16/Algorithm/tree/main/%EB%B0%B1%EC%A4%80/Gold/14503_%EB%A1%9C%EB%B4%87_%EC%B2%AD%EC%86%8C%EA%B8%B0) |
+| 백준 | 14503 | [로봇 청소기](https://www.acmicpc.net/problem/14503) | Gold | TS, 구현, 시뮬레이션 | [코드](https://github.com/yonghun16/Algorithm/tree/main/%EB%B0%B1%EC%A4%80/Gold/14503_%EB%A1%9C%EB%B4%87%E2%80%85%EC%B2%AD%EC%86%8C%EA%B8%B0) |
 | 백준 | 1662 | [압축](https://www.acmicpc.net/problem/1662) | Gold | Python, Stack, String | [코드](https://github.com/yonghun16/Algorithm/tree/main/%EB%B0%B1%EC%A4%80/Gold/1662_%EC%95%95%EC%B6%95) |
 | 백준 | 1009 | 분산처리 | Bronze |  | [코드](https://github.com/yonghun16/Algorithm/tree/main/%EB%B0%B1%EC%A4%80/Bronze/1009_%EB%B6%84%EC%82%B0%EC%B2%98%EB%A6%AC) |
 | 백준 | 2493 | [탑](https://www.acmicpc.net/problem/2493) | Gold | JS, | [코드](https://github.com/yonghun16/Algorithm/tree/main/%EB%B0%B1%EC%A4%80/Gold/2493_%ED%83%91) |

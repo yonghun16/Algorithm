@@ -2,7 +2,7 @@
 # Sub    : [BOJ] 14503 로봇 청소기
 # Date   : 2026-12-11
 # Link   : https://www.acmicpc.net/problem/14503
-# Level  : 골드 5
+# Level  : Gold 5
 # Tag    : Python, 구현, 시뮬레이션
 # ------------------------------------------------------------
 # Approach
