@@ -20,8 +20,8 @@
 import * as fs from "fs";
 
 /* 📥 Input */
-const filePath: string = fs.existsSync("./input_test.txt")
-  ? "./input_test.txt"
+const filePath: string = fs.existsSync("./input2.txt")
+  ? "./input2.txt"
   : "/dev/stdin";
 
 const input: string[] = fs
