@@ -49,6 +49,9 @@ FONT_STACK = (
     "'Malgun Gothic', sans-serif"
 )
 
+# 앞에 있을수록 먼저 읽는다
+TAG_PRIORITY = ("c", ".cpp", ".rs", ".java", ".ts", ".js", ".py")
+
 # 정올 배지
 JUNGOL_ID = "yonghun16"
 JUNGOL_PROFILE_URL = "https://jungol.co.kr/account/71256"
@@ -160,42 +163,44 @@ def _subdirectories(path: str) -> list[str]:
     ]
 
 
+def _priority(name: str) -> int:
+    for rank, ext in enumerate(TAG_PRIORITY):
+        if name.endswith(ext):
+            return rank
+    return len(TAG_PRIORITY)
+
+
 def read_metadata(folder_path: str) -> tuple[str, str]:
-    """
-    폴더 안 소스 파일 상단 20줄에서 Tag, Link 값을 찾는다.
-    (tags, link) 를 돌려주며, 찾지 못하면 빈 문자열을 돌려준다.
-    """
-    try:
-        for filename in os.listdir(folder_path):
-            file_path = os.path.join(folder_path, filename)
-            if not (
-                os.path.isfile(file_path) and filename.endswith(SOURCE_EXTS)
-            ):
-                continue
+    """상단 20줄에서 Tag, Link를 찾는다.
+    파일을 정렬해 결과를 항상 같게 하고, 선호 확장자를 먼저 본다.
+    Tag와 Link는 각각 처음 찾은 값을 쓴다."""
+    tags, link = "", ""
+    names = sorted(
+        (
+            n
+            for n in os.listdir(folder_path)
+            if n.endswith(SOURCE_EXTS)
+            and os.path.isfile(os.path.join(folder_path, n))
+        ),
+        key=lambda n: (_priority(n), n),
+    )
 
-            with open(file_path, "r", encoding="utf-8") as f:
+    for name in names:
+        try:
+            with open(os.path.join(folder_path, name), encoding="utf-8") as f:
                 head = "".join(itertools.islice(f, 20))
+        except (OSError, UnicodeDecodeError) as e:
+            print(f"오류 발생: {name}: {e}")
+            continue
 
-            # 주석 기호(/* */, """, #)와 상관없이 본문에서 바로 찾는다.
-            tag_match = re.search(r"Tag\s*:\s*(.+)", head)
-            link_match = re.search(r"Link\s*:\s*(.+)", head)
-            if tag_match or link_match:
-                tags = (
-                    clean_comment_value(tag_match.group(1))
-                    if tag_match
-                    else ""
-                )
-                link = (
-                    clean_comment_value(link_match.group(1))
-                    if link_match
-                    else ""
-                )
-                return tags, link
+        if not tags and (m := re.search(r"Tag\s*:\s*(.+)", head)):
+            tags = clean_comment_value(m.group(1))
+        if not link and (m := re.search(r"Link\s*:\s*(.+)", head)):
+            link = clean_comment_value(m.group(1))
+        if tags and link:
+            break
 
-    except (OSError, UnicodeDecodeError) as e:
-        print(f"오류 발생: {folder_path}: {e}")
-
-    return "", ""
+    return tags, link
 
 
 def collect_problems() -> list[Problem]:

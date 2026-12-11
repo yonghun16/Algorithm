@@ -12,7 +12,7 @@
 
 | 온라인 저지 | 번호 | 문제 | 난이도 | 태그 | 풀이 |
 |------|------|------|--------|------|------|
-| 백준 | 14503 | [로봇 청소기](https://www.acmicpc.net/problem/14503) | Gold | Python, 구현, 시뮬레이션 | [코드](https://github.com/yonghun16/Algorithm/tree/main/%EB%B0%B1%EC%A4%80/Gold/14503_%EB%A1%9C%EB%B4%87_%EC%B2%AD%EC%86%8C%EA%B8%B0) |
+| 백준 | 14503 | [로봇 청소기](https://www.acmicpc.net/problem/14503) | Gold | TS, 구현, 시뮬레이션 | [코드](https://github.com/yonghun16/Algorithm/tree/main/%EB%B0%B1%EC%A4%80/Gold/14503_%EB%A1%9C%EB%B4%87_%EC%B2%AD%EC%86%8C%EA%B8%B0) |
 | 백준 | 1662 | [압축](https://www.acmicpc.net/problem/1662) | Gold | Python, Stack, String | [코드](https://github.com/yonghun16/Algorithm/tree/main/%EB%B0%B1%EC%A4%80/Gold/1662_%EC%95%95%EC%B6%95) |
 | 백준 | 1009 | 분산처리 | Bronze |  | [코드](https://github.com/yonghun16/Algorithm/tree/main/%EB%B0%B1%EC%A4%80/Bronze/1009_%EB%B6%84%EC%82%B0%EC%B2%98%EB%A6%AC) |
 | 백준 | 2493 | [탑](https://www.acmicpc.net/problem/2493) | Gold | JS, | [코드](https://github.com/yonghun16/Algorithm/tree/main/%EB%B0%B1%EC%A4%80/Gold/2493_%ED%83%91) |
@@ -26,7 +26,7 @@
 | 백준 | 1436 | [영화감독 숌](https://www.acmicpc.net/problem/1436) | Silver | JS, brute force | [코드](https://github.com/yonghun16/Algorithm/tree/main/%EB%B0%B1%EC%A4%80/Silver/1436_%EC%98%81%ED%99%94%EA%B0%90%EB%8F%85_%EC%88%8C) |
 | 백준 | 1120 | [문자열](https://www.acmicpc.net/problem/) | Silver | JS, brute force | [코드](https://github.com/yonghun16/Algorithm/tree/main/%EB%B0%B1%EC%A4%80/Silver/1120_%EB%AC%B8%EC%9E%90%EC%97%B4) |
 | 백준 | 9095 | [123더하기](https://www.acmicpc.net/problem/9095) | Silver | C, DP | [코드](https://github.com/yonghun16/Algorithm/tree/main/%EB%B0%B1%EC%A4%80/Silver/9095_123%EB%8D%94%ED%95%98%EA%B8%B0) |
-| 백준 | 1018 | [체스판 다시 칠하기](https://www.acmicpc.net/problem/1018) | Silver | Python, Brute Force | [코드](https://github.com/yonghun16/Algorithm/tree/main/%EB%B0%B1%EC%A4%80/Silver/1018_%EC%B2%B4%EC%8A%A4%ED%8C%90_%EB%8B%A4%EC%8B%9C_%EC%B9%A0%ED%95%98%EA%B8%B0) |
+| 백준 | 1018 | [체스판 다시 칠하기](https://www.acmicpc.net/problem/1018) | Silver | C, Brute Force | [코드](https://github.com/yonghun16/Algorithm/tree/main/%EB%B0%B1%EC%A4%80/Silver/1018_%EC%B2%B4%EC%8A%A4%ED%8C%90_%EB%8B%A4%EC%8B%9C_%EC%B9%A0%ED%95%98%EA%B8%B0) |
 | 백준 | 11399 | [ATM](https://www.acmicpc.net/problem/11399) | Silver | JS, 그리디 | [코드](https://github.com/yonghun16/Algorithm/tree/main/%EB%B0%B1%EC%A4%80/Silver/11399_ATM) |
 | 백준 | 11050 | [이항 계수1](https://www.acmicpc.net/problem/11050) | Bronze | Python, math | [코드](https://github.com/yonghun16/Algorithm/tree/main/%EB%B0%B1%EC%A4%80/Bronze/11050_%EC%9D%B4%ED%95%AD_%EA%B3%84%EC%88%981) |
 | 백준 | 16466 | 콘서트 | Bronze |  | [코드](https://github.com/yonghun16/Algorithm/tree/main/%EB%B0%B1%EC%A4%80/Bronze/16466_%EC%BD%98%EC%84%9C%ED%8A%B8) |
@@ -43,9 +43,9 @@
 | 백준 | 2003 | [수들의합2](https://www.acmicpc.net/problem/2003) | Silver | Python, math, brute force | [코드](https://github.com/yonghun16/Algorithm/tree/main/%EB%B0%B1%EC%A4%80/Silver/2003_%EC%88%98%EB%93%A4%EC%9D%98%ED%95%A92) |
 | 백준 | 20154 | [who is winner](https://www.acmicpc.net/problem/20154) | Bronze | Python, implement | [코드](https://github.com/yonghun16/Algorithm/tree/main/%EB%B0%B1%EC%A4%80/Bronze/20154_who_is_winner) |
 | 백준 | 11723 | [집합](https://www.acmicpc.net/problem/11723) | Silver | Python, set | [코드](https://github.com/yonghun16/Algorithm/tree/main/%EB%B0%B1%EC%A4%80/Silver/11723_%EC%A7%91%ED%95%A9) |
-| 백준 | 10828 | [스택](https://www.acmicpc.net/problem/10828) | Silver | Python, Stack | [코드](https://github.com/yonghun16/Algorithm/tree/main/%EB%B0%B1%EC%A4%80/Silver/10828_%EC%8A%A4%ED%83%9D) |
+| 백준 | 10828 | [스택](https://www.acmicpc.net/problem/10828) | Silver | JS, Stack | [코드](https://github.com/yonghun16/Algorithm/tree/main/%EB%B0%B1%EC%A4%80/Silver/10828_%EC%8A%A4%ED%83%9D) |
 | 백준 | 3986 | [좋은단어](https://www.acmicpc.net/problem/3986) | Silver | JS, Stack | [코드](https://github.com/yonghun16/Algorithm/tree/main/%EB%B0%B1%EC%A4%80/Silver/3986_%EC%A2%8B%EC%9D%80%EB%8B%A8%EC%96%B4) |
-| 백준 | 1316 | [그룹 단어 체커](https://www.acmicpc.net/problem/1316) | Silver | Python, 문자열 | [코드](https://github.com/yonghun16/Algorithm/tree/main/%EB%B0%B1%EC%A4%80/Silver/1316_%EA%B7%B8%EB%A3%B9_%EB%8B%A8%EC%96%B4_%EC%B2%B4%EC%BB%A4) |
+| 백준 | 1316 | [그룹 단어 체커](https://www.acmicpc.net/problem/1316) | Silver | C, String | [코드](https://github.com/yonghun16/Algorithm/tree/main/%EB%B0%B1%EC%A4%80/Silver/1316_%EA%B7%B8%EB%A3%B9_%EB%8B%A8%EC%96%B4_%EC%B2%B4%EC%BB%A4) |
 | 백준 | 11727 | [2xn타일링 2](https://www.acmicpc.net/problem/11727) | Silver | Python, DP | [코드](https://github.com/yonghun16/Algorithm/tree/main/%EB%B0%B1%EC%A4%80/Silver/11727_2xn%ED%83%80%EC%9D%BC%EB%A7%81_2) |
 | 백준 | 1003 | [피보나치 함수](https://www.acmicpc.net/problem/1003) | Silver | Python, math | [코드](https://github.com/yonghun16/Algorithm/tree/main/%EB%B0%B1%EC%A4%80/Silver/1003_%ED%94%BC%EB%B3%B4%EB%82%98%EC%B9%98_%ED%95%A8%EC%88%98) |
 | 백준 | 1065 | [한수](https://www.acmicpc.net/problem/1065) | Silver | C, brute force | [코드](https://github.com/yonghun16/Algorithm/tree/main/%EB%B0%B1%EC%A4%80/Silver/1065_%ED%95%9C%EC%88%98) |
@@ -96,7 +96,7 @@
 | 프로그래머스 | 161989 | [덧칠하기](https://school.programmers.co.kr/learn/courses/30/lessons/161989) | 1 | JS, Greedy | [코드](https://github.com/yonghun16/Algorithm/tree/main/%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%98%EB%A8%B8%EC%8A%A4/1/161989_%EB%8D%A7%EC%B9%A0%ED%95%98%EA%B8%B0) |
 | 프로그래머스 | 250121 | [데이터 분석](https://school.programmers.co.kr/learn/courses/30/lessons/250121) | 1 | Python, | [코드](https://github.com/yonghun16/Algorithm/tree/main/%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%98%EB%A8%B8%EC%8A%A4/1/250121_%EB%8D%B0%EC%9D%B4%ED%84%B0_%EB%B6%84%EC%84%9D) |
 | 프로그래머스 | 388353 | [지게차와 크레인](https://school.programmers.co.kr/learn/courses/30/lessons/388353) | 1 | BFS, Simulation | [코드](https://github.com/yonghun16/Algorithm/tree/main/%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%98%EB%A8%B8%EC%8A%A4/1/388353_%EC%A7%80%EA%B2%8C%EC%B0%A8%EC%99%80_%ED%81%AC%EB%A0%88%EC%9D%B8) |
-| 프로그래머스 | 68644 | [두 개 뽑아서 더하기](https://school.programmers.co.kr/learn/courses/30/lessons/68644) | 1 | Python, | [코드](https://github.com/yonghun16/Algorithm/tree/main/%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%98%EB%A8%B8%EC%8A%A4/1/68644_%EB%91%90_%EA%B0%9C_%EB%BD%91%EC%95%84%EC%84%9C_%EB%8D%94%ED%95%98%EA%B8%B0) |
+| 프로그래머스 | 68644 | [두 개 뽑아서 더하기](https://school.programmers.co.kr/learn/courses/30/lessons/68644) | 1 | JS, | [코드](https://github.com/yonghun16/Algorithm/tree/main/%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%98%EB%A8%B8%EC%8A%A4/1/68644_%EB%91%90_%EA%B0%9C_%EB%BD%91%EC%95%84%EC%84%9C_%EB%8D%94%ED%95%98%EA%B8%B0) |
 | 프로그래머스 | 468370 | [중요한 단어를 스포 방지](https://school.programmers.co.kr/learn/courses/30/lessons/468370) | 1 | Python, String, Implementation | [코드](https://github.com/yonghun16/Algorithm/tree/main/%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%98%EB%A8%B8%EC%8A%A4/1/468370_%EC%A4%91%EC%9A%94%ED%95%9C_%EB%8B%A8%EC%96%B4%EB%A5%BC_%EC%8A%A4%ED%8F%AC_%EB%B0%A9%EC%A7%80) |
 | 프로그래머스 | 178871 | 달리기 경주 | 1 |  | [코드](https://github.com/yonghun16/Algorithm/tree/main/%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%98%EB%A8%B8%EC%8A%A4/1/178871_%EB%8B%AC%EB%A6%AC%EA%B8%B0_%EA%B2%BD%EC%A3%BC) |
 | 프로그래머스 | 388351 | 유연근무제 | 1 |  | [코드](https://github.com/yonghun16/Algorithm/tree/main/%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%98%EB%A8%B8%EC%8A%A4/1/388351_%EC%9C%A0%EC%97%B0%EA%B7%BC%EB%AC%B4%EC%A0%9C) |
