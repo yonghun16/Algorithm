@@ -78,5 +78,4 @@ def print_result(result) -> None:
 # 🚀 Run Program
 if __name__ == "__main__":
     data = get_input_data()
-    result = solution(data)
-    print_result(result)
+    print_result(solution(data))

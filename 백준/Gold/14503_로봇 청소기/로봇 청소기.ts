@@ -19,15 +19,20 @@
 
 import * as fs from "fs";
 
+// 방향: 0 북, 1 동, 2 남, 3 서
+const DR: readonly number[] = [-1, 0, 1, 0];
+const DC: readonly number[] = [0, 1, 0, -1];
+
+const CLEAN_EMPTY = 0;
+const WALL = 1;
+const CLEANED = 2;
+
 /* 📥 Input */
-const filePath: string = fs.existsSync("./input_test.txt")
-  ? "./input_test.txt"
+const filePath: string = fs.existsSync("./input1.txt")
+  ? "./input1.txt"
   : "/dev/stdin";
 
-const input: string[] = fs
-  .readFileSync(filePath, "utf-8")
-  .trim()
-  .split(/\r?\n+/);
+const input: string = fs.readFileSync(filePath, "utf-8");
 
 type InputData = {
   n: number;
@@ -38,15 +43,8 @@ type InputData = {
   grid: number[][];
 };
 
-const CLEAN_EMPTY = 0;
-const WALL = 1;
-const CLEANED = 2;
-
-// 방향: 0 북, 1 동, 2 남, 3 서
-const DR: readonly number[] = [-1, 0, 1, 0];
-const DC: readonly number[] = [0, 1, 0, -1];
-
-const getInputData = (lines: string[]): InputData => {
+const getInputData = (input: string): InputData => {
+  const lines: string[] = input.trim().split(/\r?\n/);
   const [n, m] = lines[0].trim().split(/\s+/).map(Number);
   const [r, c, d] = lines[1].trim().split(/\s+/).map(Number);
   const grid = lines
@@ -104,6 +102,5 @@ const printResult = (result: unknown): void => {
 /* 🚀 Run Program */
 (() => {
   const data = getInputData(input);
-  const result = solution(data);
-  printResult(result);
+  printResult(solution(data));
 })();
