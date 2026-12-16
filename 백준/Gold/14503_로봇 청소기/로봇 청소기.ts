@@ -28,9 +28,8 @@ const WALL = 1;
 const CLEANED = 2;
 
 /* 📥 Input */
-const path: string | number = fs.existsSync("./input1.txt")
-  ? "./input1.txt"
-  : 0;
+const filePath: string = "./input.txt";
+const path: string | number = fs.existsSync(filePath) ? filePath : 0;
 const input: string = fs.readFileSync(path, "utf-8");
 
 type InputData = {
