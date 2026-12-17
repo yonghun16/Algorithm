@@ -67,7 +67,7 @@
 
 | 온라인 저지 | 번호 | 문제 | 난이도 | 태그 | 풀이 |
 |------|------|------|--------|------|------|
-| 정올 | 5656 | [보석 괴물](https://jungol.co.kr/problem/5656) | Gold | Python, 누적합, 해시 | [코드](https://github.com/yonghun16/Algorithm/tree/main/%EC%A0%95%EC%98%AC/Gold/5656_%EB%B3%B4%EC%84%9D%E2%80%85%EA%B4%B4%EB%AC%BC) |
+| 정올 | 5656 | [보석 괴물](https://jungol.co.kr/problem/5656) | Gold | TS, 누적합, 해시 | [코드](https://github.com/yonghun16/Algorithm/tree/main/%EC%A0%95%EC%98%AC/Gold/5656_%EB%B3%B4%EC%84%9D%E2%80%85%EA%B4%B4%EB%AC%BC) |
 | 정올 | 9741 | 코딩은 체육과목입니다 | Bronze |  | [코드](https://github.com/yonghun16/Algorithm/tree/main/%EC%A0%95%EC%98%AC/Bronze/9741_%EC%BD%94%EB%94%A9%EC%9D%80_%EC%B2%B4%EC%9C%A1%EA%B3%BC%EB%AA%A9%EC%9E%85%EB%8B%88%EB%8B%A4) |
 | 정올 | 7021 | 등교 | Bronze |  | [코드](https://github.com/yonghun16/Algorithm/tree/main/%EC%A0%95%EC%98%AC/Bronze/7021_%EB%93%B1%EA%B5%90) |
 | 정올 | 2793 | 전자레인지 | Bronze |  | [코드](https://github.com/yonghun16/Algorithm/tree/main/%EC%A0%95%EC%98%AC/Bronze/2793_%EC%A0%84%EC%9E%90%EB%A0%88%EC%9D%B8%EC%A7%80) |
