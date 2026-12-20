@@ -28,9 +28,9 @@ const WALL = 1;
 const CLEANED = 2;
 
 /* 📥 Input */
-const filePath: string = "./input.txt";
+const filePath: string = "./input1.txt";
 const path: string | number = fs.existsSync(filePath) ? filePath : 0;
-const input: string = fs.readFileSync(path, "utf-8");
+const inputLines: string = fs.readFileSync(path, "utf-8");
 
 type InputData = {
   n: number;
@@ -41,8 +41,8 @@ type InputData = {
   grid: number[][];
 };
 
-const getInputData = (input: string): InputData => {
-  const lines: string[] = input.trim().split(/\r?\n/);
+const getInputData = (inputLines: string): InputData => {
+  const lines: string[] = inputLines.trim().split(/\r?\n/);
   const [n, m] = lines[0].trim().split(/\s+/).map(Number);
   const [r, c, d] = lines[1].trim().split(/\s+/).map(Number);
   const grid = lines
@@ -99,6 +99,6 @@ const printResult = (result: unknown): void => {
 
 /* 🚀 Run Program */
 (() => {
-  const data = getInputData(input);
+  const data = getInputData(inputLines);
   printResult(solution(data));
 })();

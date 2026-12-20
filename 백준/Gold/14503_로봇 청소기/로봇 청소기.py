@@ -29,7 +29,7 @@ CLEANED = 2
 
 
 # 📥 Input
-def read_lines() -> list[str]:
+def read_input_lines() -> list[str]:
     file_path = "./input2.txt"
     if os.path.exists(file_path):
         with open(file_path, "r", encoding="utf-8") as f:
@@ -38,7 +38,7 @@ def read_lines() -> list[str]:
 
 
 def get_input_data() -> tuple:
-    lines = [line for line in read_lines() if line.strip()]
+    lines = [line for line in read_input_lines() if line.strip()]
     n, m = map(int, lines[0].split())
     r, c, d = map(int, lines[1].split())
     grid = tuple(tuple(map(int, line.split())) for line in lines[2 : 2 + n])
