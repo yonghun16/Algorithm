@@ -42,12 +42,16 @@ type InputData = {
 };
 
 const getInputData = (input: string): InputData => {
-  const lines: string[] = input.trim().split(/\r?\n/);
-  const [n, m] = lines[0].trim().split(/\s+/).map(Number);
-  const [row, col, direction] = lines[1].trim().split(/\s+/).map(Number);
+  const lines: string[] = input
+    .split(/\r?\n/)
+    .map((line) => line.trim())
+    .filter((line) => line !== "");
+
+  const [n, m] = lines[0].split(/\s+/).map(Number);
+  const [row, col, direction] = lines[1].split(/\s+/).map(Number);
   const room = lines
     .slice(2, 2 + n)
-    .map((line) => line.trim().split(/\s+/).map(Number));
+    .map((line) => line.split(/\s+/).map(Number));
 
   return { n, m, row, col, direction, room };
 };
