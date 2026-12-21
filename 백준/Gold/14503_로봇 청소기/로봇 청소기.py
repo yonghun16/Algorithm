@@ -7,8 +7,8 @@
 # ------------------------------------------------------------
 # Approach
 # 로봇의 상태(위치, 방향)를 그대로 시뮬레이션한다.
-# - 방향 d: 0 북, 1 동, 2 남, 3 서 → 행/열 변화량을 튜플로 미리 정의한다.
-# - 반시계 90도 회전은 d → (d + 3) % 4 로 표현한다.
+# - 방향 direction: 0 북, 1 동, 2 남, 3 서 → 행/열 변화량을 튜플로 미리 정의한다.
+# - 반시계 90도 회전은 direction → (direction + 3) % 4 로 표현한다.
 # - 현재 칸이 빈 칸이면 청소 표시(2)를 하고 카운트를 올린다.
 # - 왼쪽으로 돌면서 최대 4번 확인하여 청소되지 않은 빈 칸으로 전진한다.
 #   네 방향 모두 전진할 수 없으면(for-else) 방향을 유지한 채 후진하고,
@@ -21,72 +21,73 @@ import sys
 from typing import NamedTuple
 
 # 방향: 0 북, 1 동, 2 남, 3 서
-DR = (-1, 0, 1, 0)
-DC = (0, 1, 0, -1)
+DELTA_ROW = (-1, 0, 1, 0)
+DELTA_COL = (0, 1, 0, -1)
 
-CLEAN_EMPTY = 0
+EMPTY = 0
 WALL = 1
 CLEANED = 2
 
 
 # 📥 Input
-def read_input_lines() -> list[str]:
+def read_raw_input() -> str:
     file_path = "./input2.txt"
     if os.path.exists(file_path):
         with open(file_path, "r", encoding="utf-8") as f:
-            return f.read().splitlines()
-    return sys.stdin.read().splitlines()
+            return f.read()
+    return sys.stdin.read()
 
 
 class InputData(NamedTuple):
     n: int
     m: int
-    r: int
-    c: int
-    d: int
-    grid: tuple[tuple[int, ...], ...]
+    row: int
+    col: int
+    direction: int
+    room: tuple[tuple[int, ...], ...]
 
 
 def get_input_data() -> InputData:
-    lines = [line for line in read_input_lines() if line.strip()]
+    lines = [line for line in read_raw_input().splitlines() if line.strip()]
     n, m = map(int, lines[0].split())
-    r, c, d = map(int, lines[1].split())
-    grid = tuple(tuple(map(int, line.split())) for line in lines[2 : 2 + n])
-    return InputData(n, m, r, c, d, grid)
+    row, col, direction = map(int, lines[1].split())
+    room = tuple(tuple(map(int, line.split())) for line in lines[2 : 2 + n])
+    return InputData(n, m, row, col, direction, room)
 
 
 # ⚙️ Logic
-def solution(data: InputData) -> int:
-    r, c, d = data.r, data.c, data.d
-    room = [list(row) for row in data.grid]
-    cleaned = 0
-    cleaned = 0
+def clean_room(data: InputData) -> int:
+    room = [list(room_row) for room_row in data.room]
+    row, col, direction = data.row, data.col, data.direction
+    cleaned_count = 0
 
     while True:
-        if room[r][c] == CLEAN_EMPTY:
-            room[r][c] = CLEANED
-            cleaned += 1
+        if room[row][col] == EMPTY:
+            room[row][col] = CLEANED
+            cleaned_count += 1
 
         for _ in range(4):
-            d = (d + 3) % 4  # 반시계 90도 회전
-            nr, nc = r + DR[d], c + DC[d]
-            if room[nr][nc] == CLEAN_EMPTY:
-                r, c = nr, nc
+            direction = (direction + 3) % 4  # 반시계 90도 회전
+            next_row = row + DELTA_ROW[direction]
+            next_col = col + DELTA_COL[direction]
+            if room[next_row][next_col] == EMPTY:
+                row, col = next_row, next_col
                 break
         else:
             # 네 방향 모두 청소된 칸 또는 벽: 방향 유지한 채 후진
-            br, bc = r - DR[d], c - DC[d]
-            if room[br][bc] == WALL:
-                return cleaned
-            r, c = br, bc
+            back_row = row - DELTA_ROW[direction]
+            back_col = col - DELTA_COL[direction]
+            if room[back_row][back_col] == WALL:
+                return cleaned_count
+            row, col = back_row, back_col
 
 
 # 📤 Output
-def print_result(result) -> None:
+def print_result(result: int) -> None:
     print(result)
 
 
 # 🚀 Run Program
 if __name__ == "__main__":
     data = get_input_data()
-    print_result(solution(data))
+    print_result(clean_room(data))

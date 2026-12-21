@@ -7,8 +7,8 @@
  * ------------------------------------------------------------
  * Approach
  * 로봇의 상태(위치, 방향)를 그대로 시뮬레이션한다.
- * - 방향 d: 0 북, 1 동, 2 남, 3 서 → 행/열 변화량 배열 DR, DC로 표현한다.
- * - 반시계 90도 회전은 d → (d + 3) % 4 로 표현한다.
+ * - 방향 direction: 0 북, 1 동, 2 남, 3 서 → 행/열 변화량 배열 DELTA_ROW, DELTA_COL로 표현한다.
+ * - 반시계 90도 회전은 direction → (direction + 3) % 4 로 표현한다.
  * - 현재 칸이 빈 칸이면 청소 표시(2)를 하고 카운트를 올린다.
  * - 왼쪽으로 돌면서 최대 4번 확인하여 청소되지 않은 빈 칸으로 전진한다.
  *   네 방향 모두 전진할 수 없으면 방향을 유지한 채 후진하고,
@@ -20,74 +20,74 @@
 import * as fs from "fs";
 
 // 방향: 0 북, 1 동, 2 남, 3 서
-const DR: readonly number[] = [-1, 0, 1, 0];
-const DC: readonly number[] = [0, 1, 0, -1];
+const DELTA_ROW: readonly number[] = [-1, 0, 1, 0];
+const DELTA_COL: readonly number[] = [0, 1, 0, -1];
 
-const CLEAN_EMPTY = 0;
+const EMPTY = 0;
 const WALL = 1;
 const CLEANED = 2;
 
 /* 📥 Input */
 const filePath: string = "./input1.txt";
-const path: string | number = fs.existsSync(filePath) ? filePath : 0;
-const inputLines: string = fs.readFileSync(path, "utf-8");
+const inputPath: string | number = fs.existsSync(filePath) ? filePath : 0;
+const rawInput: string = fs.readFileSync(inputPath, "utf-8");
 
 type InputData = {
   n: number;
   m: number;
-  r: number;
-  c: number;
-  d: number;
-  grid: number[][];
+  row: number;
+  col: number;
+  direction: number;
+  room: number[][];
 };
 
-const getInputData = (inputLines: string): InputData => {
-  const lines: string[] = inputLines.trim().split(/\r?\n/);
+const getInputData = (input: string): InputData => {
+  const lines: string[] = input.trim().split(/\r?\n/);
   const [n, m] = lines[0].trim().split(/\s+/).map(Number);
-  const [r, c, d] = lines[1].trim().split(/\s+/).map(Number);
-  const grid = lines
+  const [row, col, direction] = lines[1].trim().split(/\s+/).map(Number);
+  const room = lines
     .slice(2, 2 + n)
     .map((line) => line.trim().split(/\s+/).map(Number));
 
-  return { n, m, r, c, d, grid };
+  return { n, m, row, col, direction, room };
 };
 
 /* ⚙️ Logic */
-const solution = (data: InputData): string => {
-  const room: number[][] = data.grid.map((row) => [...row]);
-  let r = data.r;
-  let c = data.c;
-  let d = data.d;
-  let cleaned = 0;
+const cleanRoom = (data: InputData): string => {
+  const room: number[][] = data.room.map((roomRow) => [...roomRow]);
+  let row = data.row;
+  let col = data.col;
+  let direction = data.direction;
+  let cleanedCount = 0;
 
   while (true) {
-    if (room[r][c] === CLEAN_EMPTY) {
-      room[r][c] = CLEANED;
-      cleaned++;
+    if (room[row][col] === EMPTY) {
+      room[row][col] = CLEANED;
+      cleanedCount++;
     }
 
-    let moved = false;
+    let hasMoved = false;
     for (let i = 0; i < 4; i++) {
-      d = (d + 3) % 4; // 반시계 90도 회전
-      const nr = r + DR[d];
-      const nc = c + DC[d];
-      if (room[nr][nc] === CLEAN_EMPTY) {
-        r = nr;
-        c = nc;
-        moved = true;
+      direction = (direction + 3) % 4; // 반시계 90도 회전
+      const nextRow = row + DELTA_ROW[direction];
+      const nextCol = col + DELTA_COL[direction];
+      if (room[nextRow][nextCol] === EMPTY) {
+        row = nextRow;
+        col = nextCol;
+        hasMoved = true;
         break;
       }
     }
 
-    if (!moved) {
+    if (!hasMoved) {
       // 네 방향 모두 청소된 칸 또는 벽: 방향 유지한 채 후진
-      const br = r - DR[d];
-      const bc = c - DC[d];
-      if (room[br][bc] === WALL) {
-        return String(cleaned);
+      const backRow = row - DELTA_ROW[direction];
+      const backCol = col - DELTA_COL[direction];
+      if (room[backRow][backCol] === WALL) {
+        return String(cleanedCount);
       }
-      r = br;
-      c = bc;
+      row = backRow;
+      col = backCol;
     }
   }
 };
@@ -99,6 +99,6 @@ const printResult = (result: unknown): void => {
 
 /* 🚀 Run Program */
 (() => {
-  const data = getInputData(inputLines);
-  printResult(solution(data));
+  const data = getInputData(rawInput);
+  printResult(cleanRoom(data));
 })();
