@@ -30,10 +30,10 @@ const CLEANED = 2;
 /* 📥 Input */
 const filePath = "./input1.txt";
 const path = fs.existsSync(filePath) ? filePath : 0;
-const input = fs.readFileSync(path, "utf-8");
+const inputLines = fs.readFileSync(path, "utf-8");
 
 const getInputData = (input) => {
-  const lines = input.trim().split(/\r?\n/);
+  const lines = inputLines.trim().split(/\r?\n/);
   const [n, m] = lines[0].trim().split(/\s+/).map(Number);
   const [r, c, d] = lines[1].trim().split(/\s+/).map(Number);
   const grid = lines
@@ -90,6 +90,6 @@ const printResult = (result) => {
 
 /* 🚀 Run Program */
 (() => {
-  const data = getInputData(input);
+  const data = getInputData(inputLines);
   printResult(solution(data));
 })();

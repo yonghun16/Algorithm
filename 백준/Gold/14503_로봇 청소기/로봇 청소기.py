@@ -18,6 +18,7 @@
 
 import os
 import sys
+from typing import NamedTuple
 
 # 방향: 0 북, 1 동, 2 남, 3 서
 DR = (-1, 0, 1, 0)
@@ -37,18 +38,28 @@ def read_input_lines() -> list[str]:
     return sys.stdin.read().splitlines()
 
 
-def get_input_data() -> tuple:
+class InputData(NamedTuple):
+    n: int
+    m: int
+    r: int
+    c: int
+    d: int
+    grid: tuple[tuple[int, ...], ...]
+
+
+def get_input_data() -> InputData:
     lines = [line for line in read_input_lines() if line.strip()]
     n, m = map(int, lines[0].split())
     r, c, d = map(int, lines[1].split())
     grid = tuple(tuple(map(int, line.split())) for line in lines[2 : 2 + n])
-    return n, m, r, c, d, grid
+    return InputData(n, m, r, c, d, grid)
 
 
 # ⚙️ Logic
-def solution(data: tuple) -> int:
-    _, _, r, c, d, grid = data
-    room = [list(row) for row in grid]
+def solution(data: InputData) -> int:
+    r, c, d = data.r, data.c, data.d
+    room = [list(row) for row in data.grid]
+    cleaned = 0
     cleaned = 0
 
     while True:
